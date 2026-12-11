@@ -30,6 +30,5 @@ def judgeJanken(user_hand:, cpu_hand:)
 end
 
 def judgeAcchiMuiteHoi(user_direction:, cpu_direction:)
-  if user_direction == cpu_direction
-  end
+  user_direction == cpu_direction
 end
